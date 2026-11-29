@@ -66,3 +66,5 @@ Departments, Sectors and Users pages have Export / Import (template download ins
 
 ## New Permissions
 `audit.view` and `backup.manage` are intended for the system administrator only, but they can be granted to any role or user.
+
+composer require phpoffice/phpspreadsheet
