@@ -19,7 +19,7 @@
 <div class="d-lg-flex">
   <aside class="sidebar bg-body border-start p-3 flex-shrink-0">
     <!-- <h5 class="fw-bold mb-1"><i class="bi bi-headset text-primary"></i> الدعم الفني</h5> -->
-     <img class="mb-2 w-100" src="vendor/img/logo_ar.png" alt="دعم تك">
+     <img class="mb-2 w-100" src="/vendor/img/logo_ar.png" alt="دعم تك">
     <a href="{{ route('profile') }}" class="d-block small text-body-secondary text-decoration-none mb-3" title="حسابي"><i class="bi bi-person-circle"></i> {{ $u->name }} — {{ $u->role?->name }}</a>
     <nav class="nav nav-pills flex-column gap-1">
       @foreach($nav as [$r,$i,$l,$p]) @if(!$p || $u->hasPermission($p))
