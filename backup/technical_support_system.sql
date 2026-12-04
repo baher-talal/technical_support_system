@@ -1,11 +1,11 @@
 -- phpMyAdmin SQL Dump
--- version 5.2.0
+-- version 5.2.1
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Nov 30, 2026 at 12:02 PM
--- Server version: 10.4.27-MariaDB
--- PHP Version: 8.2.0
+-- Generation Time: Dec 04, 2026 at 07:09 PM
+-- Server version: 10.4.32-MariaDB
+-- PHP Version: 8.2.12
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -189,7 +189,48 @@ INSERT INTO `audit_logs` (`id`, `user_id`, `action`, `subject_type`, `subject_id
 (126, 1, 'deleted', 'Department', 2, 'الموارد البشرية', NULL, '127.0.0.1', '2026-11-30 08:46:58'),
 (127, 1, 'updated', 'Department', 1, 'الإدارة العامة للنظم والمعلومات', '{\"name\":[\"\\u0627\\u0644\\u0646\\u0638\\u0645 \\u0648\\u0627\\u0644\\u0645\\u0639\\u0644\\u0648\\u0645\\u0627\\u062a\",\"\\u0627\\u0644\\u0625\\u062f\\u0627\\u0631\\u0629 \\u0627\\u0644\\u0639\\u0627\\u0645\\u0629 \\u0644\\u0644\\u0646\\u0638\\u0645 \\u0648\\u0627\\u0644\\u0645\\u0639\\u0644\\u0648\\u0645\\u0627\\u062a\"],\"floor\":[\"\\u0627\\u0644\\u0623\\u0648\\u0644\",\"3\"]}', '127.0.0.1', '2026-11-30 08:47:25'),
 (128, 1, 'deleted', 'Department', 4, 'الشئون الإدارية', NULL, '127.0.0.1', '2026-11-30 08:47:31'),
-(129, 1, 'backup.created', NULL, NULL, NULL, '{\"file\":\"backup-20261130-105246.sql.gz\",\"size\":14359}', '127.0.0.1', '2026-11-30 08:52:46');
+(129, 1, 'updated', 'User', 28, 'أحمد بلال', '{\"is_active\":[true,false]}', '127.0.0.1', '2026-11-30 19:38:27'),
+(130, 1, 'updated', 'User', 28, 'أحمد بلال', '{\"is_active\":[false,true]}', '127.0.0.1', '2026-11-30 19:38:37'),
+(131, 1, 'logout', NULL, NULL, NULL, NULL, '127.0.0.1', '2026-11-30 19:40:17'),
+(132, 1, 'login', NULL, NULL, NULL, NULL, '127.0.0.1', '2026-11-30 19:43:15'),
+(133, NULL, 'login_failed', NULL, NULL, NULL, '{\"email\":\"admin@admin.com\"}', '127.0.0.1', '2026-12-02 21:03:16'),
+(134, 1, 'login', NULL, NULL, NULL, NULL, '127.0.0.1', '2026-12-02 21:03:25'),
+(135, 1, 'logout', NULL, NULL, NULL, NULL, '127.0.0.1', '2026-12-02 21:10:06'),
+(136, 1, 'login', NULL, NULL, NULL, NULL, '127.0.0.1', '2026-12-03 15:13:17'),
+(137, 1, 'created', 'User', 37, 'وائل محمد محمود', '{\"name\":\"\\u0648\\u0627\\u0626\\u0644 \\u0645\\u062d\\u0645\\u062f \\u0645\\u062d\\u0645\\u0648\\u062f\",\"email\":\"wael.mohamed@tech.com\",\"role_id\":\"6\",\"department_id\":5,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:30:08'),
+(138, 1, 'user.departments', 'User', 37, 'وائل محمد محمود', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u062d\\u0633\\u0627\\u0628\\u0627\\u062a \\u0627\\u0644\\u0645\\u062e\\u0627\\u0632\\u0646\"]}', '127.0.0.1', '2026-12-03 15:30:08'),
+(139, 1, 'created', 'User', 38, 'محمد إبراهيم', '{\"name\":\"\\u0645\\u062d\\u0645\\u062f \\u0625\\u0628\\u0631\\u0627\\u0647\\u064a\\u0645\",\"email\":\"mohamed.ibrahim@tech.com\",\"role_id\":\"6\",\"department_id\":5,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:31:05'),
+(140, 1, 'user.departments', 'User', 38, 'محمد إبراهيم', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u062d\\u0633\\u0627\\u0628\\u0627\\u062a \\u0627\\u0644\\u0645\\u062e\\u0627\\u0632\\u0646\"]}', '127.0.0.1', '2026-12-03 15:31:05'),
+(141, 1, 'created', 'User', 39, 'نهي عزت علي', '{\"name\":\"\\u0646\\u0647\\u064a \\u0639\\u0632\\u062a \\u0639\\u0644\\u064a\",\"email\":\"noha.ezzat@tech.com\",\"role_id\":\"6\",\"department_id\":5,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:32:23'),
+(142, 1, 'user.departments', 'User', 39, 'نهي عزت علي', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u062d\\u0633\\u0627\\u0628\\u0627\\u062a \\u0627\\u0644\\u0645\\u062e\\u0627\\u0632\\u0646\"]}', '127.0.0.1', '2026-12-03 15:32:23'),
+(143, 1, 'created', 'User', 40, 'فاتن كمال', '{\"name\":\"\\u0641\\u0627\\u062a\\u0646 \\u0643\\u0645\\u0627\\u0644\",\"email\":\"faten.kamal@tech.com\",\"role_id\":\"6\",\"department_id\":5,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:33:14'),
+(144, 1, 'user.departments', 'User', 40, 'فاتن كمال', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u062d\\u0633\\u0627\\u0628\\u0627\\u062a \\u0627\\u0644\\u0645\\u062e\\u0627\\u0632\\u0646\"]}', '127.0.0.1', '2026-12-03 15:33:14'),
+(145, 1, 'created', 'User', 41, 'مي عباس محمد', '{\"name\":\"\\u0645\\u064a \\u0639\\u0628\\u0627\\u0633 \\u0645\\u062d\\u0645\\u062f\",\"email\":\"may.abbas@tech.com\",\"role_id\":\"6\",\"department_id\":5,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:34:32'),
+(146, 1, 'user.departments', 'User', 41, 'مي عباس محمد', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u062d\\u0633\\u0627\\u0628\\u0627\\u062a \\u0627\\u0644\\u0645\\u062e\\u0627\\u0632\\u0646\"]}', '127.0.0.1', '2026-12-03 15:34:32'),
+(147, 1, 'created', 'Device', 37, '45', '{\"department_id\":\"5\",\"name\":\"45\",\"user_id\":\"37\",\"employee_name\":\"\\u0648\\u0627\\u0626\\u0644 \\u0645\\u062d\\u0645\\u062f \\u0645\\u062d\\u0645\\u0648\\u062f\",\"ip_address\":\"172.16.112.22\",\"subnet_mask\":\"255.255.255.0\",\"default_gateway\":\"172.16.112.1\",\"username\":\"45\",\"type\":\"system\"}', '127.0.0.1', '2026-12-03 15:36:38'),
+(148, 1, 'created', 'Device', 38, '46', '{\"department_id\":\"5\",\"name\":\"46\",\"user_id\":\"38\",\"employee_name\":\"\\u0645\\u062d\\u0645\\u062f \\u0625\\u0628\\u0631\\u0627\\u0647\\u064a\\u0645\",\"ip_address\":\"172.16.112.23\",\"subnet_mask\":\"255.255.255.0\",\"default_gateway\":\"172.16.112.1\",\"username\":\"46\",\"type\":\"system\"}', '127.0.0.1', '2026-12-03 15:38:12'),
+(149, 1, 'created', 'Device', 39, '47', '{\"department_id\":\"5\",\"name\":\"47\",\"user_id\":\"39\",\"employee_name\":\"\\u0646\\u0647\\u064a \\u0639\\u0632\\u062a \\u0639\\u0644\\u064a\",\"ip_address\":\"172.16.112.24\",\"subnet_mask\":\"255.255.255.0\",\"default_gateway\":\"172.16.112.1\",\"type\":\"system\"}', '127.0.0.1', '2026-12-03 15:39:01'),
+(150, 1, 'created', 'Device', 40, '48', '{\"department_id\":\"5\",\"name\":\"48\",\"user_id\":\"40\",\"employee_name\":\"\\u0641\\u0627\\u062a\\u0646 \\u0643\\u0645\\u0627\\u0644\",\"ip_address\":\"172.16.112.25\",\"subnet_mask\":\"255.255.255.0\",\"default_gateway\":\"172.16.112.1\",\"username\":\"48\",\"type\":\"system\"}', '127.0.0.1', '2026-12-03 15:39:46'),
+(151, 1, 'created', 'Device', 41, '49', '{\"department_id\":\"5\",\"name\":\"49\",\"user_id\":\"41\",\"employee_name\":\"\\u0645\\u064a \\u0639\\u0628\\u0627\\u0633 \\u0645\\u062d\\u0645\\u062f\",\"ip_address\":\"172.16.112.26\",\"subnet_mask\":\"255.255.255.0\",\"default_gateway\":\"172.16.112.1\",\"username\":\"49\",\"type\":\"system\"}', '127.0.0.1', '2026-12-03 15:40:32'),
+(152, 1, 'updated', 'User', 1, 'باهر طلال', '{\"name\":[\"\\u0645\\u062f\\u064a\\u0631 \\u0627\\u0644\\u0646\\u0638\\u0627\\u0645\",\"\\u0628\\u0627\\u0647\\u0631 \\u0637\\u0644\\u0627\\u0644\"]}', '127.0.0.1', '2026-12-03 15:42:07'),
+(153, 1, 'created', 'Department', 10, 'إدارة المشتريات', '{\"name\":\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u0627\\u0644\\u0645\\u0634\\u062a\\u0631\\u064a\\u0627\\u062a\",\"building\":\"B\",\"floor\":\"2\",\"room_number\":\"202\"}', '127.0.0.1', '2026-12-03 15:45:52'),
+(154, 1, 'created', 'User', 42, 'أمير الجيار', '{\"name\":\"\\u0623\\u0645\\u064a\\u0631 \\u0627\\u0644\\u062c\\u064a\\u0627\\u0631\",\"email\":\"amir.elgayer@tech\",\"role_id\":\"6\",\"department_id\":10,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:46:43'),
+(155, 1, 'user.departments', 'User', 42, 'أمير الجيار', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u0627\\u0644\\u0645\\u0634\\u062a\\u0631\\u064a\\u0627\\u062a\"]}', '127.0.0.1', '2026-12-03 15:46:43'),
+(156, 1, 'updated', 'User', 42, 'أمير الجيار', '{\"email\":[\"amir.elgayer@tech\",\"amir.elgayer@tech.com\"]}', '127.0.0.1', '2026-12-03 15:47:02'),
+(157, 1, 'created', 'User', 43, 'محمد عصام', '{\"name\":\"\\u0645\\u062d\\u0645\\u062f \\u0639\\u0635\\u0627\\u0645\",\"email\":\"mohamed.essam@tech.com\",\"role_id\":\"6\",\"department_id\":10,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:47:39'),
+(158, 1, 'user.departments', 'User', 43, 'محمد عصام', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u0627\\u0644\\u0645\\u0634\\u062a\\u0631\\u064a\\u0627\\u062a\"]}', '127.0.0.1', '2026-12-03 15:47:39'),
+(159, 1, 'created', 'User', 44, 'رانيا عزت', '{\"name\":\"\\u0631\\u0627\\u0646\\u064a\\u0627 \\u0639\\u0632\\u062a\",\"email\":\"rania.ezzt@tech.com\",\"role_id\":\"6\",\"department_id\":10,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:49:12'),
+(160, 1, 'user.departments', 'User', 44, 'رانيا عزت', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u0627\\u0644\\u0645\\u0634\\u062a\\u0631\\u064a\\u0627\\u062a\"]}', '127.0.0.1', '2026-12-03 15:49:12'),
+(161, 1, 'created', 'User', 45, 'ندي محمد', '{\"name\":\"\\u0646\\u062f\\u064a \\u0645\\u062d\\u0645\\u062f\",\"email\":\"nada.mohamed@tech.com\",\"role_id\":\"6\",\"department_id\":10,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:49:46'),
+(162, 1, 'user.departments', 'User', 45, 'ندي محمد', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u0627\\u0644\\u0645\\u0634\\u062a\\u0631\\u064a\\u0627\\u062a\"]}', '127.0.0.1', '2026-12-03 15:49:46'),
+(163, 1, 'created', 'User', 46, 'محمد راضي', '{\"name\":\"\\u0645\\u062d\\u0645\\u062f \\u0631\\u0627\\u0636\\u064a\",\"email\":\"mohamed.radi@tech.com\",\"role_id\":\"6\",\"department_id\":10,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:51:14'),
+(164, 1, 'user.departments', 'User', 46, 'محمد راضي', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u0627\\u0644\\u0645\\u0634\\u062a\\u0631\\u064a\\u0627\\u062a\"]}', '127.0.0.1', '2026-12-03 15:51:15'),
+(165, 1, 'created', 'User', 47, 'محمد عطية', '{\"name\":\"\\u0645\\u062d\\u0645\\u062f \\u0639\\u0637\\u064a\\u0629\",\"email\":\"mohamed.atia@tech.com\",\"role_id\":\"6\",\"department_id\":10,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:52:56'),
+(166, 1, 'user.departments', 'User', 47, 'محمد عطية', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u0627\\u0644\\u0645\\u0634\\u062a\\u0631\\u064a\\u0627\\u062a\"]}', '127.0.0.1', '2026-12-03 15:52:56'),
+(167, 1, 'created', 'User', 48, 'محمد يحي زكريا', '{\"name\":\"\\u0645\\u062d\\u0645\\u062f \\u064a\\u062d\\u064a \\u0632\\u0643\\u0631\\u064a\\u0627\",\"email\":\"mohamed.yahya@tech.com\",\"role_id\":\"6\",\"department_id\":10,\"is_active\":true}', '127.0.0.1', '2026-12-03 15:54:40'),
+(168, 1, 'user.departments', 'User', 48, 'محمد يحي زكريا', '{\"before\":[],\"after\":[\"\\u0625\\u062f\\u0627\\u0631\\u0629 \\u0627\\u0644\\u0645\\u0634\\u062a\\u0631\\u064a\\u0627\\u062a\"]}', '127.0.0.1', '2026-12-03 15:54:40'),
+(169, 1, 'login', NULL, NULL, NULL, NULL, '127.0.0.1', '2026-12-04 16:05:54'),
+(170, 1, 'backup.created', NULL, NULL, NULL, '{\"file\":\"backup-20261204-180758.sql.gz\",\"size\":17239}', '127.0.0.1', '2026-12-04 16:07:58');
 
 -- --------------------------------------------------------
 
@@ -218,7 +259,8 @@ INSERT INTO `departments` (`id`, `name`, `created_at`, `updated_at`, `building`,
 (6, 'الإدارة العامة للحسابات', '2026-11-30 05:42:55', '2026-11-30 06:05:31', 'B', '1', '146', NULL),
 (7, 'إدارة البنوك', '2026-11-30 05:51:00', '2026-11-30 05:51:00', 'B', '1', '145', NULL),
 (8, 'الإدارة العامة للمراجعة', '2026-11-30 06:15:34', '2026-11-30 06:15:34', 'B', '1', '144', NULL),
-(9, 'إدارة مراقبة المخازن', '2026-11-30 06:19:43', '2026-11-30 06:19:43', 'B', '3', '307', NULL);
+(9, 'إدارة مراقبة المخازن', '2026-11-30 06:19:43', '2026-11-30 06:19:43', 'B', '3', '307', NULL),
+(10, 'إدارة المشتريات', '2026-12-03 15:45:52', '2026-12-03 15:45:52', 'B', '2', '202', NULL);
 
 -- --------------------------------------------------------
 
@@ -274,7 +316,19 @@ INSERT INTO `department_user` (`id`, `user_id`, `department_id`, `created_at`, `
 (33, 33, 9, '2026-11-30 06:21:25', '2026-11-30 06:21:25'),
 (34, 34, 9, '2026-11-30 06:22:02', '2026-11-30 06:22:02'),
 (35, 35, 9, '2026-11-30 06:22:23', '2026-11-30 06:22:23'),
-(36, 36, 9, '2026-11-30 06:22:53', '2026-11-30 06:22:53');
+(36, 36, 9, '2026-11-30 06:22:53', '2026-11-30 06:22:53'),
+(37, 37, 5, '2026-12-03 15:30:08', '2026-12-03 15:30:08'),
+(38, 38, 5, '2026-12-03 15:31:05', '2026-12-03 15:31:05'),
+(39, 39, 5, '2026-12-03 15:32:23', '2026-12-03 15:32:23'),
+(40, 40, 5, '2026-12-03 15:33:14', '2026-12-03 15:33:14'),
+(41, 41, 5, '2026-12-03 15:34:32', '2026-12-03 15:34:32'),
+(42, 42, 10, '2026-12-03 15:46:43', '2026-12-03 15:46:43'),
+(43, 43, 10, '2026-12-03 15:47:39', '2026-12-03 15:47:39'),
+(44, 44, 10, '2026-12-03 15:49:12', '2026-12-03 15:49:12'),
+(45, 45, 10, '2026-12-03 15:49:46', '2026-12-03 15:49:46'),
+(46, 46, 10, '2026-12-03 15:51:15', '2026-12-03 15:51:15'),
+(47, 47, 10, '2026-12-03 15:52:56', '2026-12-03 15:52:56'),
+(48, 48, 10, '2026-12-03 15:54:40', '2026-12-03 15:54:40');
 
 -- --------------------------------------------------------
 
@@ -345,7 +399,12 @@ INSERT INTO `devices` (`id`, `type`, `department_id`, `user_id`, `name`, `cpu`, 
 (33, 'system', 9, 33, '22', NULL, NULL, NULL, NULL, NULL, 'محمد عبدالله عبدة', '172.16.122.12', NULL, NULL, '2026-11-30 06:24:35', '2026-11-30 06:24:35', '255.255.255.0', '172.16.122.1', '22', 'eyJpdiI6ImN6UHE2MEtubEMyMmR5amI5S3NBNEE9PSIsInZhbHVlIjoieVNWQWQ0Tm9YSFlrUFBXWTVibjhpUT09IiwibWFjIjoiYzI4MzJkZmVkYTJkNjFlNzRmNmRhOTYxMzQxM2U4NDczYjg5NTUzNzgwODcwY2ViZWQ0NGRmOTBhNTU1NDc3ZSIsInRhZyI6IiJ9'),
 (34, 'system', 9, 34, '23', NULL, NULL, NULL, NULL, NULL, 'أحمد حسام إمام', '172.16.122.13', NULL, NULL, '2026-11-30 06:26:07', '2026-11-30 06:26:07', '255.255.255.0', '172.16.122.1', '23', 'eyJpdiI6IlpOTkFPVnJRR2JyYmNuS3o5WVBCVHc9PSIsInZhbHVlIjoiWWtqcFAxRW5CTDFGM0YyTHVFSTNndz09IiwibWFjIjoiMDk3ZDQyYTEwZjk1Y2IzZjI4Y2YxOGU2NWFiM2JjNDFiZjI4NWIwMWM2MmM1ZTgxNmQ4Mzc0OTk1YjkyYmY5ZSIsInRhZyI6IiJ9'),
 (35, 'system', 9, 35, '24', NULL, NULL, NULL, NULL, NULL, 'وئل أحمد إمام', '172.16.122.14', NULL, NULL, '2026-11-30 06:26:34', '2026-11-30 06:26:34', '255.255.255.0', '172.16.122.1', '24', 'eyJpdiI6ImpGamJpZlBzRSt5VXJZZnlRekVWN2c9PSIsInZhbHVlIjoiWXhtUDBiY3VJWWRIdEFHSTVhdDJaZz09IiwibWFjIjoiZTlhNDU3NTg5M2IyMjY5NjA1ZjFiNjBjZDIzMjg2MTk3OGIyYmRjMTc3YjBmYzA0M2IxMjc2OThhN2ZmYzA5MCIsInRhZyI6IiJ9'),
-(36, 'system', 9, 36, '25', NULL, NULL, NULL, NULL, NULL, 'محمد حسن إبراهيم', '172.16.122.15', NULL, NULL, '2026-11-30 06:26:58', '2026-11-30 06:26:58', '255.255.255.0', '172.16.122.1', '25', 'eyJpdiI6Im5Ed2xGMTVFVG13andxc2ViSGt6a0E9PSIsInZhbHVlIjoiRzRUckhxd2RoeEJ5L2ZMMFptOWYrQT09IiwibWFjIjoiMWMwYTczYTg3YjA5ZWZhM2Y3ZmQ2OGNlMjk4MDBmMGUwYjU2ZDJiNzVkZWJhZjFhODJhNWU5NzRhYjA3NmUwYyIsInRhZyI6IiJ9');
+(36, 'system', 9, 36, '25', NULL, NULL, NULL, NULL, NULL, 'محمد حسن إبراهيم', '172.16.122.15', NULL, NULL, '2026-11-30 06:26:58', '2026-11-30 06:26:58', '255.255.255.0', '172.16.122.1', '25', 'eyJpdiI6Im5Ed2xGMTVFVG13andxc2ViSGt6a0E9PSIsInZhbHVlIjoiRzRUckhxd2RoeEJ5L2ZMMFptOWYrQT09IiwibWFjIjoiMWMwYTczYTg3YjA5ZWZhM2Y3ZmQ2OGNlMjk4MDBmMGUwYjU2ZDJiNzVkZWJhZjFhODJhNWU5NzRhYjA3NmUwYyIsInRhZyI6IiJ9'),
+(37, 'system', 5, 37, '45', NULL, NULL, NULL, NULL, NULL, 'وائل محمد محمود', '172.16.112.22', NULL, NULL, '2026-12-03 15:36:38', '2026-12-03 15:36:38', '255.255.255.0', '172.16.112.1', '45', 'eyJpdiI6IlA4andUTGdreWtSUE9WSHU5aVEydVE9PSIsInZhbHVlIjoiNmszSHNkWmQyZTdwYkRyenNMNnFkQT09IiwibWFjIjoiMDYxZGQ2ZDE5YzEyMzVjZmQ3MTAxMTdlN2FjM2Y5ZGFiZTI1YmM0YjQ1OWY2ODk5NGJkNjdhNGExODk3YzM0NiIsInRhZyI6IiJ9'),
+(38, 'system', 5, 38, '46', NULL, NULL, NULL, NULL, NULL, 'محمد إبراهيم', '172.16.112.23', NULL, NULL, '2026-12-03 15:38:12', '2026-12-03 15:38:12', '255.255.255.0', '172.16.112.1', '46', 'eyJpdiI6ImF0bWpPOHRCQUxGcVJjdW95dmIvdlE9PSIsInZhbHVlIjoiT0oweXNKRkN0SytyWktzRUdPclJqUT09IiwibWFjIjoiYjlhMGJmYzIzNDAyMGNkZTBjYWUwMDY2YjMwNTE3YzJjNzUwZGYyZGJhOWZjZDE4YzNkMWQyMmNhY2NjM2E1NCIsInRhZyI6IiJ9'),
+(39, 'system', 5, 39, '47', NULL, NULL, NULL, NULL, NULL, 'نهي عزت علي', '172.16.112.24', NULL, NULL, '2026-12-03 15:39:01', '2026-12-03 15:39:01', '255.255.255.0', '172.16.112.1', NULL, NULL),
+(40, 'system', 5, 40, '48', NULL, NULL, NULL, NULL, NULL, 'فاتن كمال', '172.16.112.25', NULL, NULL, '2026-12-03 15:39:46', '2026-12-03 15:39:46', '255.255.255.0', '172.16.112.1', '48', 'eyJpdiI6IndUcy9zQzBPa05Zdk4yZmd5Y0xidHc9PSIsInZhbHVlIjoiUU1OYmw3bnoxMEhucXBZRGZoandoQT09IiwibWFjIjoiNGQ4ODExMjQ4YmQ5NWY1ZDFiYTg1ZDdmODA1OWMwOGJmM2FmZTc0YjMyYjllNTM3MGE0YzNlZGFiYzAzYzU5OSIsInRhZyI6IiJ9'),
+(41, 'system', 5, 41, '49', NULL, NULL, NULL, NULL, NULL, 'مي عباس محمد', '172.16.112.26', NULL, NULL, '2026-12-03 15:40:32', '2026-12-03 15:40:32', '255.255.255.0', '172.16.112.1', '49', 'eyJpdiI6IkhaejliY3N4MS9FR3JYS3Ztbm1QV0E9PSIsInZhbHVlIjoibjJ6enZXbkQ4K0phK1QvOXRmRERLdz09IiwibWFjIjoiMzE0MTIzMjkyYjFjNmZiZWE2MTk1YjE5ZWEyNDNiOWNiYzVjNTlkODYyYjc3YjY1ZGY2MDI2Y2YzNmEzMzQ0ZCIsInRhZyI6IiJ9');
 
 -- --------------------------------------------------------
 
@@ -656,7 +715,7 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `role_id`, `department_id`, `name`, `email`, `email_verified_at`, `password`, `remember_token`, `created_at`, `updated_at`, `phone`, `is_active`) VALUES
-(1, 1, NULL, 'مدير النظام', 'admin@admin.com', NULL, '$2y$12$0MZ2mV5D1diA.kJ.THcMSeQDTGVNpMxpEYaFew..gLWK9ENNwcLiS', NULL, '2026-11-30 05:15:58', '2026-11-30 05:15:58', NULL, 1),
+(1, 1, NULL, 'باهر طلال', 'admin@admin.com', NULL, '$2y$12$0MZ2mV5D1diA.kJ.THcMSeQDTGVNpMxpEYaFew..gLWK9ENNwcLiS', NULL, '2026-11-30 05:15:58', '2026-12-03 15:42:07', NULL, 1),
 (2, 6, 5, 'سلوي حامد', 'salwa.hamed@tech.com', NULL, '$2y$12$Ba/oeh20hIhhBJTlnoTGFORN2tBTBLJqK4/L4TA31RLiQv40HB0tC', NULL, '2026-11-30 05:23:12', '2026-11-30 05:23:12', NULL, 1),
 (3, 6, 5, 'سماح عبد الفتاح', 'samah.fatah@tech.com', NULL, '$2y$12$/jOUW/MhG3oBT80PrGu0Fu5uOhSQNjktCgSynvxp0vu2lSqTUizJe', NULL, '2026-11-30 05:23:38', '2026-11-30 05:23:38', NULL, 1),
 (4, 6, 5, 'إيهاب حسين', 'ehab.hessiun@tech.com', NULL, '$2y$12$HHXLly9Yjod91cRY5TOm7evIZIuJvre8nhPGYl../zkQvD/QVgi6K', NULL, '2026-11-30 05:24:13', '2026-11-30 05:24:13', NULL, 1),
@@ -683,7 +742,7 @@ INSERT INTO `users` (`id`, `role_id`, `department_id`, `name`, `email`, `email_v
 (25, 6, 6, 'لمياء جلال', 'lamia.galal@tech.com', NULL, '$2y$12$k5aGpdFw8MduyASn9hkLeu9jwoy9IVqhnt8iLOJEcmrDpWBYdE23y', NULL, '2026-11-30 05:50:13', '2026-11-30 05:50:13', NULL, 1),
 (26, 6, 7, 'رشا مجدي', 'rasha.magdy@tech.com', NULL, '$2y$12$gvqXnRRF4TFA0Wb1aitAbu7oatt03SKNrIKbzkgHtx4ub6Y.CNgLu', NULL, '2026-11-30 06:10:03', '2026-11-30 06:10:03', NULL, 1),
 (27, 6, 7, 'رامي أشرف', 'ramy.ashraf@tech.com', NULL, '$2y$12$lZ914/.EpzWWdfFLHT35SeVD10xh3wNUjkb7zzhGnXI.74swvZ1he', NULL, '2026-11-30 06:10:26', '2026-11-30 06:10:26', NULL, 1),
-(28, 6, 7, 'أحمد بلال', 'ahmed.belal@tech.com', NULL, '$2y$12$D3yyCAwkqSZD4Gu1KDGyn.MtFsHysSsa6bonwe2qVMriNmZ5JXWoq', NULL, '2026-11-30 06:10:53', '2026-11-30 06:10:53', NULL, 1),
+(28, 6, 7, 'أحمد بلال', 'ahmed.belal@tech.com', NULL, '$2y$12$D3yyCAwkqSZD4Gu1KDGyn.MtFsHysSsa6bonwe2qVMriNmZ5JXWoq', NULL, '2026-11-30 06:10:53', '2026-11-30 19:38:37', NULL, 1),
 (29, 6, 7, 'إيمان علي سعد', 'eman.ali@tech.com', NULL, '$2y$12$1YajHpJCKPskoNjkkXG6aOPr8.yK0DHsCV1uBDnq6PXGgWB2ql1qW', NULL, '2026-11-30 06:11:21', '2026-11-30 06:11:21', NULL, 1),
 (30, 6, 8, 'سعيد رمضان', 'saeed.ramdan@tech.com', NULL, '$2y$12$7UMHuMr0mgUJksAR5/idWevZNSp3JqR0MFhubwi6kiyECtM1D4OSa', NULL, '2026-11-30 06:16:28', '2026-11-30 06:16:28', NULL, 1),
 (31, 6, 9, 'محمد طارق الصاوي', 'mohamed.tarek@tech.com', NULL, '$2y$12$drYSikCST9I7KYqmEk5/EuBS4.PoS6Z7tt9Qpf.8kPGlzvM8zo4bi', NULL, '2026-11-30 06:20:17', '2026-11-30 06:20:17', NULL, 1),
@@ -691,7 +750,19 @@ INSERT INTO `users` (`id`, `role_id`, `department_id`, `name`, `email`, `email_v
 (33, 6, 9, 'محمد عبدالله عبدة', 'mohamed.abdo@tech.com', NULL, '$2y$12$iStteh01jL/aGdKxVxLBtef8iqlFwPIuwoFHM0uEXrk8t8ZkkBtu6', NULL, '2026-11-30 06:21:25', '2026-11-30 06:21:25', NULL, 1),
 (34, 6, 9, 'أحمد حسام إمام', 'ahmed.hossam@tech.com', NULL, '$2y$12$f/cRW6tJ9Me3FdZ6N.IJtOfYk8IuVjhYvTO3kJoVTXmy0K1fgCAcK', NULL, '2026-11-30 06:22:02', '2026-11-30 06:25:14', NULL, 1),
 (35, 6, 9, 'وئل أحمد إمام', 'wael.emam@tech.com', NULL, '$2y$12$TQ6nPwbyv.BCkI.HziRVP.5XYlmb5cYp24zWvUiKZoeaz1K7TCD66', NULL, '2026-11-30 06:22:22', '2026-11-30 06:22:22', NULL, 1),
-(36, 6, 9, 'محمد حسن إبراهيم', 'mohamed.hassan@tech.com', NULL, '$2y$12$vs46Q1cbMbD89ed31KvpO.MhtEeqrP1dwfaMXq8hpD/kk/BtZ1z2i', NULL, '2026-11-30 06:22:53', '2026-11-30 06:22:53', NULL, 1);
+(36, 6, 9, 'محمد حسن إبراهيم', 'mohamed.hassan@tech.com', NULL, '$2y$12$vs46Q1cbMbD89ed31KvpO.MhtEeqrP1dwfaMXq8hpD/kk/BtZ1z2i', NULL, '2026-11-30 06:22:53', '2026-11-30 06:22:53', NULL, 1),
+(37, 6, 5, 'وائل محمد محمود', 'wael.mohamed@tech.com', NULL, '$2y$12$Lddahd2ZcYFOPI66KtLjC.3PfFt17K.G4RASIRqxOe7ltb/VSgbL6', NULL, '2026-12-03 15:30:08', '2026-12-03 15:30:08', NULL, 1),
+(38, 6, 5, 'محمد إبراهيم', 'mohamed.ibrahim@tech.com', NULL, '$2y$12$14KjBaJaI/Pm3ZNH83C5SOtj4LriWQPTIClckYZyjIJcbK26anxfq', NULL, '2026-12-03 15:31:05', '2026-12-03 15:31:05', NULL, 1),
+(39, 6, 5, 'نهي عزت علي', 'noha.ezzat@tech.com', NULL, '$2y$12$oRy4LgDYBrD.giuWkT9U3e0M45ydsOd1NoK2CGIpkUqxt7BGSZjjO', NULL, '2026-12-03 15:32:23', '2026-12-03 15:32:23', NULL, 1),
+(40, 6, 5, 'فاتن كمال', 'faten.kamal@tech.com', NULL, '$2y$12$8a8KyKdhNmE8EWt0AxCE7OX2TNOh2Zl7Yxb47Z5lvg1y3aEADJUhW', NULL, '2026-12-03 15:33:14', '2026-12-03 15:33:14', NULL, 1),
+(41, 6, 5, 'مي عباس محمد', 'may.abbas@tech.com', NULL, '$2y$12$ai5UE9bF76bU9mArVMGose0YIRV3nabSsiu2UKKS5LlwpBoKeTTbO', NULL, '2026-12-03 15:34:32', '2026-12-03 15:34:32', NULL, 1),
+(42, 6, 10, 'أمير الجيار', 'amir.elgayer@tech.com', NULL, '$2y$12$IGmyly9UysEy5DYU.oXcLusEpb1F2V.3SJspc8iDXOE/cO2kjc8S.', NULL, '2026-12-03 15:46:43', '2026-12-03 15:47:02', NULL, 1),
+(43, 6, 10, 'محمد عصام', 'mohamed.essam@tech.com', NULL, '$2y$12$oQr5Y0uvZgPyZHmxVpNaYeAo399YR/q2aag7PFBnQ05MdeSdVZHjG', NULL, '2026-12-03 15:47:39', '2026-12-03 15:47:39', NULL, 1),
+(44, 6, 10, 'رانيا عزت', 'rania.ezzt@tech.com', NULL, '$2y$12$VttvVyXOrhLyVN.RktYFKORBIPUDaGPW9JgmKJ0jMP0ceFyskXVf2', NULL, '2026-12-03 15:49:12', '2026-12-03 15:49:12', NULL, 1),
+(45, 6, 10, 'ندي محمد', 'nada.mohamed@tech.com', NULL, '$2y$12$I4YotLI6XSU.T2H/mVDloe8ZCZcoUvVGeqWrv.Xuiyj/3JUotc9mO', NULL, '2026-12-03 15:49:46', '2026-12-03 15:49:46', NULL, 1),
+(46, 6, 10, 'محمد راضي', 'mohamed.radi@tech.com', NULL, '$2y$12$9CEe690BCRbu06ekylL7RuOIAdv0oTUNOELwMk6idowhttR0bBuxy', NULL, '2026-12-03 15:51:14', '2026-12-03 15:51:14', NULL, 1),
+(47, 6, 10, 'محمد عطية', 'mohamed.atia@tech.com', NULL, '$2y$12$PzPOBar73Dk9/70tcSaI5.3pwvtChsgoZDyYeap3iVYgNoMvhE7VG', NULL, '2026-12-03 15:52:56', '2026-12-03 15:52:56', NULL, 1),
+(48, 6, 10, 'محمد يحي زكريا', 'mohamed.yahya@tech.com', NULL, '$2y$12$zCwbtsSAXA6eQ71zU1rFtOJYyWWZQCTPzAjEI02Ps0hKMgNwnhjhm', NULL, '2026-12-03 15:54:40', '2026-12-03 15:54:40', NULL, 1);
 
 --
 -- Indexes for dumped tables
@@ -860,25 +931,25 @@ ALTER TABLE `app_notifications`
 -- AUTO_INCREMENT for table `audit_logs`
 --
 ALTER TABLE `audit_logs`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=130;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=171;
 
 --
 -- AUTO_INCREMENT for table `departments`
 --
 ALTER TABLE `departments`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
 
 --
 -- AUTO_INCREMENT for table `department_user`
 --
 ALTER TABLE `department_user`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=49;
 
 --
 -- AUTO_INCREMENT for table `devices`
 --
 ALTER TABLE `devices`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=42;
 
 --
 -- AUTO_INCREMENT for table `migrations`
@@ -926,7 +997,7 @@ ALTER TABLE `ticket_supplies`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=49;
 
 --
 -- Constraints for dumped tables
